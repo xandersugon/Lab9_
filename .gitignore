@@ -1,0 +1,21 @@
+# Python clutter
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# C/C++ Compiled files
+*.o
+*.obj
+*.exe
+*.out
+
+# Node/JavaScript dependencies
+node_modules/
+npm-debug.log*
+
+# Operating System files
+.DS_Store
+Thumbs.db
